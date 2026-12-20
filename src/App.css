@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, whitesmoke, #b8e2ef);
+}
+
+/* Heading */
+#heading {
+    padding-top: 80px;
+    font-size: 42px;
+    color: white;
+    margin-bottom: 15px;
+    text-shadow: 2px 3px 4px black;
+}
+
+/* Form Card */
+#Form {
+    width: 550px;
+    max-width: 90%;
+    margin: 30px auto;
+    background: rgb(248, 246, 248);
+    padding: 30px;
+    border-radius: 18px;
+    /* box-shadow: 0 10px 30px #33333344; */
+    box-shadow: 1px 2px 10px black;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #764ba2;
+    box-shadow: 0 0 5px #764ba2;
+}
+
+button {
+    padding: 0.5rem 1.5rem;
+    background: linear-gradient(135deg, rgb(202, 238, 250), white);
+    color:cadetblue;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0px 10px #764ba266;
+}
+
+/* Answer Card */
+#outPut {
+    width: 550px;
+    max-width: 90%;
+    min-height: 150px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    color: #333;
+    border-radius: 18px;
+    box-shadow: 1px 2px 10px black;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    #heading {
+        font-size: 32px;
+        padding-top: 50px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
